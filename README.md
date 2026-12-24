@@ -21,11 +21,16 @@ Construo sistemas, automações e protótipos com IA. Alguns resolvem problema d
 | **[ConfereFlow](https://github.com/Matheusroc/confere-flow)** | Protótipo para conferir mercadoria no recebimento. [Testar no navegador](https://matheusroc.github.io/confere-flow/) | React · TypeScript |
 | **The Feed** | Protótipo de portal de notícias para a Geração Z | TypeScript · Supabase · Gemini |
 | **FechaFigu** | Protótipo para trocar figurinhas da Copa de 2026 | HTML · CSS · JavaScript |
+| **Foco em Gestão** | Marca própria para criar ferramentas de gestão para pequenos negócios | Pesquisa e conceito |
 | **Publicação no LinkedIn** | Automação que levou uma rotina de 2h para 10min | n8n · Python |
-
-### No trabalho
-
-Construí um conciliador fiscal que cruza XML, SPED e SAP, e, em dupla, o portal que o setor usa no dia a dia.
+| **Automação do blog de games** | Script que escreve artigos com IA e deixa como rascunho no Blogger | Python · Groq · GitHub Actions |
+| **Quem Sou Eu 2026** | Protótipo de quiz que compara as tuas respostas com os candidatos à Presidência | Next.js · Prisma · PostgreSQL |
+| **Vitrine de afiliados** | Protótipo de loja para links de afiliado da Shopee | React · TypeScript · Supabase |
+| **Conciliador XML × SPED × SAP** | Cruza três fontes de dados fiscais e aponta divergência por nota e por item. Em uso na empresa | SPED · SAP B1 · XML |
+| **Portal Fiscal · Central Executiva** | Portal que o setor fiscal usa no dia a dia, feito em dupla | Supabase · Google Sheets · Cloudflare |
+| **Extensão Chrome · Facilitador** | Puxa chaves de acesso do WhatsApp, tira as duplicadas e manda para o portal | Extensão Chrome · Google Login |
+| **[Bot de Telegram](https://github.com/Matheusroc/BotTelegram)** | Meu primeiro projeto em Python, de 2023 | Python · Telegram API |
+| **[Jogo 3D de sobrevivência](https://github.com/Matheusroc/Game-3D-Game-Final)** | Ideia de jogo numa cidade abandonada, de 2023 | Blender · Godot |
 
 O código da maioria é privado. Conto mais [no meu site](https://matheusdarocha.com.br/#projetos).
 
