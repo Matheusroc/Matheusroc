@@ -18,7 +18,7 @@ Construo sistemas, automações e protótipos com IA. Alguns resolvem problema d
 |---|---|---|
 | **Conserva Gestão** | Estoque, pedidos, rotas de entrega e caixa de uma revenda familiar | Next.js · Supabase |
 | **Muse Lab** | Laboratório onde agentes de IA trabalham juntos: um implementa, outro revisa | Claude Code · Codex |
-| **ConfereFlow** | Protótipo para conferir mercadoria no recebimento | React · TypeScript |
+| **[ConfereFlow](https://github.com/Matheusroc/confere-flow)** | Protótipo para conferir mercadoria no recebimento. [Testar no navegador](https://matheusroc.github.io/confere-flow/) | React · TypeScript |
 | **The Feed** | Protótipo de portal de notícias para a Geração Z | TypeScript · Supabase · Gemini |
 | **FechaFigu** | Protótipo para trocar figurinhas da Copa de 2026 | HTML · CSS · JavaScript |
 | **Publicação no LinkedIn** | Automação que levou uma rotina de 2h para 10min | n8n · Python |
