@@ -1,28 +1,41 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.png">
-  <img alt="Matheus da Rocha. Eu vejo o problema. Depois eu construo a solução." src="assets/banner-claro.png" width="100%">
+  <img alt="Matheus da Rocha. Eu vejo o problema. Depois eu construo a solução. 2021: primeiros sites. 2023: bot em Python. 2024: games 2D e 3D. 2025: automação e IA. 2026: sistemas em uso." src="assets/banner-claro.png" width="100%">
 </picture>
 
 <br>
 
-Trabalho no fiscal, em Blumenau, e já passei por administrativo, compras e financeiro. Quando uma rotina trava, eu construo a ferramenta que falta.
+Construo sistemas, automações e protótipos com IA. Alguns resolvem problema da empresa, outros nasceram de ideia minha.
 
-### O que eu construí
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribuicoes-escuro.svg">
+  <img alt="Contribuições no GitHub nos últimos 12 meses" src="assets/contribuicoes-claro.svg" width="100%">
+</picture>
 
-| Projeto | O que resolve | Situação |
+### Projetos pessoais
+
+| Projeto | O que é | Feito com |
 |---|---|---|
-| **Conciliador XML × SPED × SAP** | Cruza três fontes fiscais e aponta divergência por nota e por item | Em uso na empresa |
-| **Portal Fiscal · Central Executiva** | Notas, pendências, indicadores e permissões por filial num lugar só | Em produção, feito em dupla |
-| **Conserva Gestão** | Estoque, pedidos, rotas de entrega e caixa de uma revenda familiar | Produto próprio |
-| **Publicação no LinkedIn** | Organiza a pauta, prepara o material e agenda o post | De 2h para 10min |
+| **Conserva Gestão** | Estoque, pedidos, rotas de entrega e caixa de uma revenda familiar | Next.js · Supabase |
+| **Muse Lab** | Laboratório onde agentes de IA trabalham juntos: um implementa, outro revisa | Claude Code · Codex |
+| **ConfereFlow** | Protótipo para conferir mercadoria no recebimento | React · TypeScript |
+| **The Feed** | Protótipo de portal de notícias para a Geração Z | TypeScript · Supabase · Gemini |
+| **FechaFigu** | Protótipo para trocar figurinhas da Copa de 2026 | HTML · CSS · JavaScript |
+| **Publicação no LinkedIn** | Automação que levou uma rotina de 2h para 10min | n8n · Python |
 
-O código desses projetos é privado. Conto como cada um funciona [no meu site](https://matheusdarocha.com.br/#projetos).
+### No trabalho
+
+Construí um conciliador fiscal que cruza XML, SPED e SAP, e, em dupla, o portal que o setor usa no dia a dia.
+
+O código da maioria é privado. Conto mais [no meu site](https://matheusdarocha.com.br/#projetos).
 
 ### Como cheguei aqui
 
-- **2023** · Publiquei meu [bot de Telegram em Python](https://github.com/Matheusroc/BotTelegram), feito para aprender. Está do jeito que eu programava na época.
-- **2025** · Comecei a mexer com n8n e TypeScript.
-- **2026** · Passei a construir sistemas que resolvem a rotina de quem trabalha comigo.
+- **2021** · Primeiro curso de desenvolvimento web.
+- **2023** · Fiz um [bot de Telegram em Python](https://github.com/Matheusroc/BotTelegram) e escrevi a [ideia de um jogo 3D](https://github.com/Matheusroc/Game-3D-Game-Final) de sobrevivência, com Blender e Godot.
+- **2024** · Me formei em desenvolvimento de games 2D e 3D, de apps e de sistemas com C# e SQL, na Escola VMF.
+- **2025** · Entrei em automação com n8n e em inteligência artificial.
+- **2026** · Juntei tudo: comecei a colocar sistemas em uso de verdade.
 
 ### O que eu uso
 
@@ -32,4 +45,4 @@ Python · TypeScript · Next.js · Astro · Supabase · Cloudflare · n8n · SAP
 
 [Site](https://matheusdarocha.com.br) · [LinkedIn](https://www.linkedin.com/in/matheusdarocha21/) · [Currículo](https://matheusdarocha.com.br/cv/)
 
-<sub>**In English:** I work in tax in Blumenau, Brazil, and build the tools my own routine is missing. [Read more](https://matheusdarocha.com.br/en/).</sub>
+<sub>**In English:** I build systems, automations and prototypes with AI, at work and on my own. [Read more](https://matheusdarocha.com.br/en/).</sub>
